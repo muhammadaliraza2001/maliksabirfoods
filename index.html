@@ -1,0 +1,1159 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malik Sabir Foods | Crunching Every Moment with Quality & Taste</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Poppins, Inter & Noto Nastaliq Urdu -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@500;700&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        forest: {
+                            DEFAULT: '#0B3B24',
+                            dark: '#062616',
+                            mid: '#145A38',
+                            light: '#E8F3EE',
+                        },
+                        royal: {
+                            DEFAULT: '#1E40AF',
+                            navy: '#0F294A',
+                            light: '#EFF6FF',
+                        },
+                        crimson: {
+                            DEFAULT: '#B91C1C',
+                            dark: '#881313',
+                        },
+                        sun: {
+                            DEFAULT: '#FACC15',
+                            amber: '#D97706',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Poppins', 'sans-serif'],
+                        urdu: ['Noto Nastaliq Urdu', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Architectural grid pattern for rich visual depth */
+        .architectural-grid {
+            background-image: 
+                linear-gradient(to right, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+            background-size: 36px 36px;
+        }
+
+        /* Realistic 3D Pillow-Pack Styling with Crimp Seals */
+        .pillow-pack {
+            box-shadow: 
+                inset 0 8px 14px rgba(255, 255, 255, 0.38),
+                inset 0 -10px 18px rgba(0, 0, 0, 0.35),
+                inset 10px 0 16px rgba(255, 255, 255, 0.16),
+                inset -10px 0 16px rgba(0, 0, 0, 0.28),
+                0 16px 26px -6px rgba(15, 41, 74, 0.35);
+            position: relative;
+        }
+        .pillow-pack::before,
+        .pillow-pack::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            right: 0;
+            height: 9px;
+            background: repeating-linear-gradient(
+                90deg,
+                rgba(255, 255, 255, 0.25) 0px,
+                rgba(255, 255, 255, 0.25) 2px,
+                rgba(0, 0, 0, 0.22) 2px,
+                rgba(0, 0, 0, 0.22) 4px
+            );
+        }
+        .pillow-pack::before {
+            top: 0;
+            border-top-left-radius: 0.75rem;
+            border-top-right-radius: 0.75rem;
+        }
+        .pillow-pack::after {
+            bottom: 0;
+            border-bottom-left-radius: 0.75rem;
+            border-bottom-right-radius: 0.75rem;
+        }
+
+        /* Subtle Floating Animation */
+        @keyframes floatGentle {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-6px); }
+        }
+        .animate-float-slow {
+            animation: floatGentle 4.5s ease-in-out infinite;
+        }
+        .animate-float-delayed {
+            animation: floatGentle 5.2s ease-in-out 1.1s infinite;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-forest selection:text-white">
+
+    <!-- ===================================================================== -->
+    <!-- 1. STICKY TOP NAVIGATION BAR                                          -->
+    <!-- ===================================================================== -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <!-- Top Micro Bar -->
+        <div class="bg-royal-navy text-white text-xs py-1.5 px-4 hidden sm:block">
+            <div class="max-w-7xl mx-auto flex items-center justify-between">
+                <div class="flex items-center gap-4">
+                    <span class="flex items-center gap-1.5 text-emerald-300 font-medium">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                        PFA Licensed &amp; HACCP Aligned Manufacturing
+                    </span>
+                    <span class="text-slate-400">|</span>
+                    <span class="text-slate-200">Razabad, Faisalabad, Punjab, Pakistan</span>
+                </div>
+                <div class="flex items-center gap-4">
+                    <a href="https://www.facebook.com/maliksabirfoods" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-300 transition-colors flex items-center gap-1">
+                        <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+                        <span>/maliksabirfoods</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Nav Row -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Circular Company Logo (Auto-switches to images/logo.png if present) -->
+                <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+                    <div id="header-logo-container" class="w-14 h-14 flex-shrink-0 transition-transform duration-300 group-hover:scale-105"></div>
+                    <div>
+                        <span class="block font-heading font-black text-lg sm:text-xl tracking-tight text-royal-navy leading-none">
+                            MALIK SABIR <span class="text-forest">FOODS</span>
+                        </span>
+                        <span class="block text-[11px] font-semibold uppercase tracking-widest text-slate-500 mt-1">
+                            Faisalabad • Est. 2017
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-sm font-semibold text-royal-navy hover:text-forest transition-colors">Home</a>
+                    <a href="#products" class="text-sm font-semibold text-slate-600 hover:text-forest transition-colors">Our Snacks</a>
+                    <a href="#quality" class="text-sm font-semibold text-slate-600 hover:text-forest transition-colors">Quality &amp; Safety</a>
+                    <a href="#about" class="text-sm font-semibold text-slate-600 hover:text-forest transition-colors">Leadership</a>
+                    <a href="#distributor" class="text-sm font-semibold text-slate-600 hover:text-forest transition-colors">Contact</a>
+                </nav>
+
+                <!-- Right CTAs -->
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="https://www.facebook.com/maliksabirfoods" target="_blank" rel="noopener noreferrer" aria-label="Malik Sabir Foods Facebook" class="p-2.5 rounded-xl bg-royal-light text-royal hover:bg-royal hover:text-white transition-colors" title="Follow /maliksabirfoods">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+                    </a>
+                    <a href="#distributor" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl font-heading font-bold text-sm text-white bg-forest hover:bg-forest-mid shadow-md shadow-forest/20 transition-all transform hover:-translate-y-0.5">
+                        Become a Distributor
+                    </a>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="p-2.5 rounded-xl text-royal-navy hover:bg-slate-100 focus:outline-none">
+                        <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                        <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6 space-y-2 shadow-xl">
+            <a href="#home" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-royal-navy hover:bg-forest-light">Home</a>
+            <a href="#products" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-forest-light">Our Snacks</a>
+            <a href="#quality" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-forest-light">Quality &amp; Safety</a>
+            <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-forest-light">Leadership</a>
+            <div class="pt-3 border-t border-slate-100 flex flex-col gap-3">
+                <a href="https://www.facebook.com/maliksabirfoods" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-2.5 rounded-xl bg-royal-light text-royal text-sm font-bold">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+                    Follow @maliksabirfoods
+                </a>
+                <a href="#distributor" class="mobile-nav-link text-center py-3.5 rounded-xl font-heading font-bold text-white bg-forest shadow-md">
+                    Become a Distributor
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- 2. LAYERED FOREST GREEN & ROYAL BLUE HERO BANNER                      -->
+    <!-- ===================================================================== -->
+    <section id="home" class="relative bg-gradient-to-br from-forest-dark via-forest to-royal-navy text-white overflow-hidden">
+        <!-- Architectural Grid Overlay -->
+        <div class="absolute inset-0 architectural-grid pointer-events-none"></div>
+        <!-- Subtle Ambient Depth Glows -->
+        <div class="absolute -top-24 -left-24 w-96 h-96 bg-emerald-500/15 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 right-0 w-[28rem] h-[28rem] bg-blue-500/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                
+                <!-- Left Copy Column (7 cols) -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-emerald-200 text-xs font-bold uppercase tracking-wider mb-6">
+                        <span class="w-2 h-2 rounded-full bg-sun animate-pulse"></span>
+                        Leading FMCG Snack Manufacturer • Faisalabad
+                    </div>
+
+                    <h1 class="font-heading font-black text-4xl sm:text-5xl lg:text-[3.35rem] tracking-tight leading-[1.12] mb-4">
+                        Crunching Every Moment with <span class="text-sun">Quality &amp; Taste</span>
+                    </h1>
+
+                    <!-- Authentic Urdu Tagline -->
+                    <div class="my-4 inline-block lg:block px-4 py-2 rounded-2xl bg-royal-navy/60 border border-blue-400/25">
+                        <p class="font-urdu text-2xl sm:text-3xl text-emerald-200 leading-loose" dir="rtl" lang="ur">
+                            ذائقہ اور معیار کا بہترین امتزاج — ملک صابر فوڈز
+                        </p>
+                    </div>
+
+                    <p class="text-slate-200 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed mb-8">
+                        From high-speed automated extrusion and frying lines in Razabad, Faisalabad to retail shelves nationwide, Malik Sabir Foods crafts hygienic, high-barrier packaged snacks trusted by families and wholesale partners.
+                    </p>
+
+                    <!-- Action Buttons -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="#products" class="w-full sm:w-auto px-8 py-4 rounded-xl font-heading font-bold text-sm sm:text-base text-forest-dark bg-white hover:bg-emerald-50 shadow-xl transition-all transform hover:-translate-y-0.5 text-center">
+                            Explore Our Snacks &rarr;
+                        </a>
+                        <a href="#distributor" class="w-full sm:w-auto px-8 py-4 rounded-xl font-heading font-bold text-sm sm:text-base text-white bg-royal hover:bg-blue-700 border border-blue-400/40 shadow-lg transition-all text-center">
+                            Become a Distributor
+                        </a>
+                    </div>
+
+                    <!-- Company Metrics Bar -->
+                    <div class="grid grid-cols-3 gap-4 mt-10 pt-8 border-t border-white/15 max-w-xl mx-auto lg:mx-0">
+                        <div class="bg-white/5 rounded-2xl p-3.5 border border-white/10">
+                            <div class="font-heading font-black text-2xl sm:text-3xl text-white">2017</div>
+                            <div class="text-[11px] font-semibold text-emerald-300 uppercase tracking-wider mt-0.5">Established</div>
+                        </div>
+                        <div class="bg-white/5 rounded-2xl p-3.5 border border-white/10">
+                            <div class="font-heading font-black text-2xl sm:text-3xl text-sun">11+</div>
+                            <div class="text-[11px] font-semibold text-emerald-300 uppercase tracking-wider mt-0.5">Snack Varieties</div>
+                        </div>
+                        <div class="bg-white/5 rounded-2xl p-3.5 border border-white/10">
+                            <div class="font-heading font-black text-2xl sm:text-3xl text-white">100%</div>
+                            <div class="text-[11px] font-semibold text-emerald-300 uppercase tracking-wider mt-0.5">QA Verified</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right 4-Pack Interactive Retail Showcase Card (5 cols) -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-5 sm:p-6 shadow-2xl">
+                        <div class="flex items-center justify-between mb-4 pb-3 border-b border-white/15">
+                            <div>
+                                <span class="text-[11px] font-bold uppercase tracking-widest text-emerald-300">Flagship Retail Lineup</span>
+                                <h2 class="font-heading font-bold text-base text-white">Click Any Pack to Inspect</h2>
+                            </div>
+                            <span class="px-2.5 py-1 rounded-lg bg-crimson text-white font-heading font-bold text-[10px] uppercase tracking-wider">
+                                Hot Sellers
+                            </span>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-3.5 sm:gap-4">
+                            
+                            <!-- Pack 1: Sigma Snacks -->
+                            <button onclick="openProductModal(6)" class="group text-left bg-white/95 hover:bg-white rounded-2xl p-3.5 shadow-md transition-all duration-300 animate-float-slow focus:outline-none">
+                                <div class="pillow-pack w-full h-36 rounded-xl bg-gradient-to-br from-crimson via-red-700 to-royal-navy flex flex-col items-center justify-center p-2.5 text-center overflow-hidden">
+                                    <span class="px-2 py-0.5 rounded bg-sun text-royal-navy font-heading font-black text-[8px] tracking-widest uppercase mb-1">FLAGSHIP</span>
+                                    <span class="font-heading font-black text-lg text-white tracking-tight leading-none">SIGMA</span>
+                                    <span class="font-heading font-bold text-[9px] text-amber-200 tracking-widest uppercase mt-0.5">SNACKS</span>
+                                    <svg class="w-10 h-10 mt-1" viewBox="0 0 64 64">
+                                        <circle cx="24" cy="34" r="11" fill="#FBBF24"/>
+                                        <circle cx="40" cy="30" r="10" fill="#F59E0B"/>
+                                        <circle cx="32" cy="42" r="9" fill="#D97706"/>
+                                    </svg>
+                                </div>
+                                <div class="mt-2.5 flex items-center justify-between">
+                                    <div>
+                                        <h3 class="font-heading font-bold text-xs sm:text-sm text-royal-navy group-hover:text-forest">Sigma Snacks</h3>
+                                        <p class="text-[11px] text-slate-500">Extruded Crunch</p>
+                                    </div>
+                                    <span class="w-6 h-6 rounded-full bg-forest-light text-forest flex items-center justify-center text-xs font-bold group-hover:bg-forest group-hover:text-white transition-colors">&rarr;</span>
+                                </div>
+                            </button>
+
+                            <!-- Pack 2: Time Pass -->
+                            <button onclick="openProductModal(2)" class="group text-left bg-white/95 hover:bg-white rounded-2xl p-3.5 shadow-md transition-all duration-300 animate-float-delayed focus:outline-none">
+                                <div class="pillow-pack w-full h-36 rounded-xl bg-gradient-to-br from-amber-500 via-orange-600 to-crimson flex flex-col items-center justify-center p-2.5 text-center overflow-hidden">
+                                    <span class="px-2 py-0.5 rounded bg-white text-crimson font-heading font-black text-[8px] tracking-widest uppercase mb-1">3 FLAVORS</span>
+                                    <span class="font-heading font-black text-lg text-white tracking-tight leading-none">TIME PASS</span>
+                                    <span class="font-heading font-bold text-[8px] text-yellow-200 tracking-wider uppercase mt-0.5">MASALEDAR CRUNCH</span>
+                                    <svg class="w-10 h-10 mt-1" viewBox="0 0 64 64">
+                                        <rect x="14" y="24" width="22" height="10" rx="5" transform="rotate(-18 14 24)" fill="#FDE047"/>
+                                        <rect x="28" y="34" width="22" height="10" rx="5" transform="rotate(15 28 34)" fill="#FACC15"/>
+                                    </svg>
+                                </div>
+                                <div class="mt-2.5 flex items-center justify-between">
+                                    <div>
+                                        <h3 class="font-heading font-bold text-xs sm:text-sm text-royal-navy group-hover:text-forest">Time Pass</h3>
+                                        <p class="text-[11px] text-slate-500">Classic • Masala • Herb</p>
+                                    </div>
+                                    <span class="w-6 h-6 rounded-full bg-forest-light text-forest flex items-center justify-center text-xs font-bold group-hover:bg-forest group-hover:text-white transition-colors">&rarr;</span>
+                                </div>
+                            </button>
+
+                            <!-- Pack 3: Kabab Ji Pops -->
+                            <button onclick="openProductModal(4)" class="group text-left bg-white/95 hover:bg-white rounded-2xl p-3.5 shadow-md transition-all duration-300 animate-float-delayed focus:outline-none">
+                                <div class="pillow-pack w-full h-36 rounded-xl bg-gradient-to-br from-forest-mid via-forest to-forest-dark flex flex-col items-center justify-center p-2.5 text-center overflow-hidden">
+                                    <span class="px-2 py-0.5 rounded bg-sun text-forest-dark font-heading font-black text-[8px] tracking-widest uppercase mb-1">CORN POPS</span>
+                                    <span class="font-heading font-black text-base text-white tracking-tight leading-tight">KABAB JI POPS</span>
+                                    <span class="font-urdu text-[11px] text-emerald-200 mt-0.5" dir="rtl">مزہ جو دل جیت لے</span>
+                                    <svg class="w-9 h-9 mt-0.5" viewBox="0 0 64 64">
+                                        <circle cx="26" cy="32" r="9" fill="#FDE047"/>
+                                        <circle cx="39" cy="34" r="8" fill="#F59E0B"/>
+                                    </svg>
+                                </div>
+                                <div class="mt-2.5 flex items-center justify-between">
+                                    <div>
+                                        <h3 class="font-heading font-bold text-xs sm:text-sm text-royal-navy group-hover:text-forest">Kabab Ji Pops</h3>
+                                        <p class="text-[11px] text-slate-500">Savory Corn Puffs</p>
+                                    </div>
+                                    <span class="w-6 h-6 rounded-full bg-forest-light text-forest flex items-center justify-center text-xs font-bold group-hover:bg-forest group-hover:text-white transition-colors">&rarr;</span>
+                                </div>
+                            </button>
+
+                            <!-- Pack 4: Sheru Bhai Snacks -->
+                            <button onclick="openProductModal(5)" class="group text-left bg-white/95 hover:bg-white rounded-2xl p-3.5 shadow-md transition-all duration-300 animate-float-slow focus:outline-none">
+                                <div class="pillow-pack w-full h-36 rounded-xl bg-gradient-to-br from-royal via-blue-800 to-royal-navy flex flex-col items-center justify-center p-2.5 text-center overflow-hidden">
+                                    <span class="px-2 py-0.5 rounded bg-sun text-royal-navy font-heading font-black text-[8px] tracking-widest uppercase mb-1">KIDS SPECIAL</span>
+                                    <span class="font-heading font-black text-base text-sun tracking-tight leading-tight">SHERU BHAI</span>
+                                    <span class="font-heading font-bold text-[8px] text-white tracking-widest uppercase">KING OF CRUNCH</span>
+                                    <svg class="w-9 h-9 mt-1" viewBox="0 0 64 64">
+                                        <polygon points="32,8 39,24 56,26 43,38 47,55 32,46 17,55 21,38 8,26 25,24" fill="#FACC15"/>
+                                    </svg>
+                                </div>
+                                <div class="mt-2.5 flex items-center justify-between">
+                                    <div>
+                                        <h3 class="font-heading font-bold text-xs sm:text-sm text-royal-navy group-hover:text-forest">Sheru Bhai</h3>
+                                        <p class="text-[11px] text-slate-500">Kids' Favorite Crunch</p>
+                                    </div>
+                                    <span class="w-6 h-6 rounded-full bg-forest-light text-forest flex items-center justify-center text-xs font-bold group-hover:bg-forest group-hover:text-white transition-colors">&rarr;</span>
+                                </div>
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 3. 4-PILLAR TRUST & COMPLIANCE STRIP                                  -->
+    <!-- ===================================================================== -->
+    <section class="bg-white border-b border-slate-200 shadow-sm relative z-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-7">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+                
+                <!-- Pillar 1 -->
+                <div class="flex items-center gap-3.5 p-3.5 rounded-2xl bg-forest-light/70 border border-forest/15">
+                    <div class="w-11 h-11 rounded-xl bg-forest text-white flex items-center justify-center flex-shrink-0 shadow-sm">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                    </div>
+                    <div>
+                        <h3 class="font-heading font-bold text-sm text-royal-navy">Hygienic Processing</h3>
+                        <p class="text-xs text-slate-600">Automated touch-free lines</p>
+                    </div>
+                </div>
+
+                <!-- Pillar 2 -->
+                <div class="flex items-center gap-3.5 p-3.5 rounded-2xl bg-royal-light/80 border border-royal/15">
+                    <div class="w-11 h-11 rounded-xl bg-royal text-white flex items-center justify-center flex-shrink-0 shadow-sm">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+                    </div>
+                    <div>
+                        <h3 class="font-heading font-bold text-sm text-royal-navy">GMP &amp; HACCP</h3>
+                        <p class="text-xs text-slate-600">Strict critical control points</p>
+                    </div>
+                </div>
+
+                <!-- Pillar 3 -->
+                <div class="flex items-center gap-3.5 p-3.5 rounded-2xl bg-forest-light/70 border border-forest/15">
+                    <div class="w-11 h-11 rounded-xl bg-forest text-white flex items-center justify-center flex-shrink-0 shadow-sm">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+                    </div>
+                    <div>
+                        <h3 class="font-heading font-bold text-sm text-royal-navy">High-Barrier BOPP Films</h3>
+                        <p class="text-xs text-slate-600">Nitrogen-flushed crispness</p>
+                    </div>
+                </div>
+
+                <!-- Pillar 4 -->
+                <div class="flex items-center gap-3.5 p-3.5 rounded-2xl bg-royal-light/80 border border-royal/15">
+                    <div class="w-11 h-11 rounded-xl bg-royal text-white flex items-center justify-center flex-shrink-0 shadow-sm">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    </div>
+                    <div>
+                        <h3 class="font-heading font-bold text-sm text-royal-navy">PFA Approved</h3>
+                        <p class="text-xs text-slate-600">Punjab Food Authority licensed</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. FILTERABLE PRODUCT CATALOG                                         -->
+    <!-- ===================================================================== -->
+    <section id="products" class="py-16 sm:py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-forest-light text-forest font-heading font-bold text-xs uppercase tracking-widest mb-3">
+                    <span class="w-1.5 h-1.5 rounded-full bg-crimson"></span>
+                    Complete Product Portfolio
+                </span>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-royal-navy tracking-tight">
+                    Signature Snacks &amp; Retail Pack Sizes
+                </h2>
+                <p class="text-slate-600 mt-3 text-base">
+                    Filter by snack category or click any product card to inspect retail pack rates, flavor notes, and ingredients.
+                </p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 mb-12" id="filter-buttons">
+                <button data-filter="all" class="filter-btn active px-5 py-2.5 rounded-xl font-heading font-bold text-sm bg-forest text-white shadow-md transition-all">
+                    All Products (11)
+                </button>
+                <button data-filter="extruded" class="filter-btn px-5 py-2.5 rounded-xl font-heading font-semibold text-sm bg-white text-slate-700 hover:bg-forest-light border border-slate-200 transition-all">
+                    Extruded &amp; Corn Puffs
+                </button>
+                <button data-filter="fried" class="filter-btn px-5 py-2.5 rounded-xl font-heading font-semibold text-sm bg-white text-slate-700 hover:bg-forest-light border border-slate-200 transition-all">
+                    Chips, Slanty &amp; Nimko
+                </button>
+                <button data-filter="kids" class="filter-btn px-5 py-2.5 rounded-xl font-heading font-semibold text-sm bg-white text-slate-700 hover:bg-forest-light border border-slate-200 transition-all">
+                    Kids' Specials
+                </button>
+            </div>
+
+            <!-- Product Grid (Populated via JS from PRODUCTS array) -->
+            <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 sm:gap-7"></div>
+
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5. QUALITY ASSURANCE & FOOD SAFETY SPOTLIGHT                          -->
+    <!-- ===================================================================== -->
+    <section id="quality" class="py-16 sm:py-24 bg-royal-navy text-white relative overflow-hidden">
+        <div class="absolute inset-0 architectural-grid pointer-events-none opacity-60"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Copy & 4 QA Cards (7 cols) -->
+                <div class="lg:col-span-7 space-y-6">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-forest/80 border border-emerald-400/30 text-emerald-300 font-heading font-bold text-xs uppercase tracking-widest">
+                        Quality Assurance &amp; Food Safety
+                    </span>
+                    <h2 class="font-heading font-extrabold text-3xl sm:text-4xl leading-tight">
+                        Engineered for Crunch, Verified by Strict Food Safety Standards
+                    </h2>
+                    <p class="text-slate-200 text-base leading-relaxed">
+                        At our Razabad, Faisalabad production facility, every batch is monitored by our dedicated Quality Assurance team—covering raw corn grits, farm potatoes, edible oils, seasoning uniformity, and flexible barrier film seal integrity.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-5">
+                            <div class="w-9 h-9 rounded-lg bg-forest text-emerald-300 font-heading font-bold text-xs flex items-center justify-center mb-3">01</div>
+                            <h3 class="font-heading font-bold text-base text-white">Raw Material Testing</h3>
+                            <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">Moisture, aflatoxin, free fatty acid (FFA), and sensory checks on incoming grains, spices, and palm olein.</p>
+                        </div>
+
+                        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-5">
+                            <div class="w-9 h-9 rounded-lg bg-royal text-blue-200 font-heading font-bold text-xs flex items-center justify-center mb-3">02</div>
+                            <h3 class="font-heading font-bold text-base text-white">HACCP &amp; GMP Controls</h3>
+                            <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">Documented Critical Control Points (CCPs), allergen management, and sanitized stainless-steel contact lines.</p>
+                        </div>
+
+                        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-5">
+                            <div class="w-9 h-9 rounded-lg bg-forest text-emerald-300 font-heading font-bold text-xs flex items-center justify-center mb-3">03</div>
+                            <h3 class="font-heading font-bold text-base text-white">Metallized Barrier Packaging</h3>
+                            <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">Multi-layer BOPP laminates with nitrogen flushing and leak-tested heat seals to lock in crispness.</p>
+                        </div>
+
+                        <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-2xl p-5">
+                            <div class="w-9 h-9 rounded-lg bg-crimson text-white font-heading font-bold text-xs flex items-center justify-center mb-3">04</div>
+                            <h3 class="font-heading font-bold text-base text-white">PFA Regulatory Compliance</h3>
+                            <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">Full compliance with Punjab Food Authority hygiene protocols, batch coding, and accurate nutritional labeling.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Razabad Production Line Card (5 cols) -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white text-slate-800 rounded-3xl p-7 sm:p-8 shadow-2xl border-t-4 border-forest">
+                        <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-widest text-forest">Manufacturing Facility</span>
+                                <h3 class="font-heading font-extrabold text-xl text-royal-navy mt-0.5">Razabad Production Lines</h3>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-forest-light text-forest font-heading font-bold text-xs">Faisalabad</span>
+                        </div>
+
+                        <ul class="mt-6 space-y-4 text-sm">
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-full bg-forest text-white flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">✓</span>
+                                <span><strong class="text-royal-navy">Automated Corn Extrusion Lines:</strong> High-shear cooking and precision seasoning tumblers for even flavor coating on every puff.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-full bg-royal text-white flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">✓</span>
+                                <span><strong class="text-royal-navy">Continuous Frying &amp; Pellet Lines:</strong> Thermostatically controlled frying for golden color, low oil uptake, and shattering crispness.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-full bg-forest text-white flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">✓</span>
+                                <span><strong class="text-royal-navy">High-Speed VFFS Packaging:</strong> Hermetic pillow-pack sealing with automated batch coding, MRP printing, and carton packing.</span>
+                            </li>
+                        </ul>
+
+                        <div class="mt-6 pt-5 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-slate-500">
+                            <span>In-House QA Laboratory</span>
+                            <span class="text-forest font-bold">Zero-Compromise Hygiene</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 6. LEADERSHIP & ABOUT US SECTION                                      -->
+    <!-- ===================================================================== -->
+    <section id="about" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Company Story (6 cols) -->
+                <div class="lg:col-span-6 space-y-4">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-royal-light text-royal font-heading font-bold text-xs uppercase tracking-widest">
+                        About Malik Sabir Foods
+                    </span>
+                    <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-royal-navy tracking-tight">
+                        Built on Integrity, Innovation &amp; Authentic Pakistani Taste
+                    </h2>
+                    <p class="text-slate-600 text-base leading-relaxed">
+                        Co-founded in <strong>2017 in Faisalabad</strong> by <strong>Malik Waqas Ahmad</strong> (Chief Executive Officer) and <strong>Malik Awais Ahmad</strong>, Malik Sabir Foods was established with a singular goal: delivering safe, hygienic, and bold-flavored snacks that families trust and retailers love to stock.
+                    </p>
+                    <p class="text-slate-600 text-base leading-relaxed">
+                        Operating from our modern manufacturing hub in Razabad, Faisalabad, our growing distribution network connects wholesale dealers, superstores, and neighborhood retailers across Punjab and Pakistan.
+                    </p>
+                    <div class="p-4 rounded-2xl bg-forest-light/70 border-l-4 border-forest mt-4">
+                        <p class="text-sm font-semibold text-forest-dark italic">
+                            "Every pack bearing the Malik Sabir Foods emblem represents our promise of fresh crunch, honest value, and strict food safety."
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Co-Founders Leadership Cards (6 cols) -->
+                <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    
+                    <!-- CEO Card: Malik Waqas Ahmad -->
+                    <div class="rounded-3xl bg-gradient-to-b from-forest to-forest-dark text-white p-6 shadow-xl border border-forest-mid relative overflow-hidden">
+                        <div class="w-14 h-14 rounded-2xl bg-white text-forest font-heading font-black text-xl flex items-center justify-center shadow-md mb-5">
+                            MW
+                        </div>
+                        <span class="inline-block px-2.5 py-0.5 rounded bg-white/15 text-emerald-200 text-[11px] font-bold uppercase tracking-wider mb-2">
+                            Co-Founder &amp; CEO
+                        </span>
+                        <h3 class="font-heading font-extrabold text-xl text-white">Malik Waqas Ahmad</h3>
+                        <p class="text-xs text-slate-200 leading-relaxed mt-3">
+                            Leading corporate vision, brand development, and strategic nationwide distributor partnerships for Malik Sabir Foods.
+                        </p>
+                        <div class="mt-5 pt-4 border-t border-white/15 flex items-center justify-between text-xs text-emerald-300 font-semibold">
+                            <span>Malik Sabir Foods</span>
+                            <span>Est. 2017</span>
+                        </div>
+                    </div>
+
+                    <!-- Co-Founder Card: Malik Awais Ahmad -->
+                    <div class="rounded-3xl bg-royal-light/70 text-royal-navy p-6 shadow-lg border border-royal/20 relative overflow-hidden">
+                        <div class="w-14 h-14 rounded-2xl bg-royal text-white font-heading font-black text-xl flex items-center justify-center shadow-md mb-5">
+                            MA
+                        </div>
+                        <span class="inline-block px-2.5 py-0.5 rounded bg-royal/10 text-royal text-[11px] font-bold uppercase tracking-wider mb-2">
+                            Co-Founder &amp; Director
+                        </span>
+                        <h3 class="font-heading font-extrabold text-xl text-royal-navy">Malik Awais Ahmad</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mt-3">
+                            Directing manufacturing operations, production efficiency, and supply chain reliability across our Faisalabad facility.
+                        </p>
+                        <div class="mt-5 pt-4 border-t border-royal/15 flex items-center justify-between text-xs text-royal font-semibold">
+                            <span>Operations &amp; Supply</span>
+                            <span>Faisalabad</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 7. DISTRIBUTOR & WHOLESALE INQUIRY FORM (DIRECT TO WHATSAPP)          -->
+    <!-- ===================================================================== -->
+    <section id="distributor" class="py-16 sm:py-24 bg-slate-100 border-t border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-slate-200 grid grid-cols-1 lg:grid-cols-12">
+                
+                <!-- Left Info Panel (5 cols) -->
+                <div class="lg:col-span-5 bg-gradient-to-br from-forest-dark via-forest to-royal-navy text-white p-8 sm:p-10 flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute inset-0 architectural-grid pointer-events-none opacity-40"></div>
+                    <div class="relative z-10 space-y-4">
+                        <span class="inline-block px-3 py-1 rounded-full bg-crimson text-white font-heading font-bold text-xs uppercase tracking-widest">
+                            Wholesale &amp; Distribution
+                        </span>
+                        <h2 class="font-heading font-extrabold text-2xl sm:text-3xl leading-tight">
+                            Partner With Malik Sabir Foods
+                        </h2>
+                        <p class="text-sm text-slate-200 leading-relaxed">
+                            Looking to become an authorized distributor, wholesale dealer, or retail stockist in your city? Fill out the form and your inquiry will open directly in our official WhatsApp chat.
+                        </p>
+
+                        <div class="space-y-4 pt-6 text-sm">
+                            <div class="flex items-start gap-3">
+                                <span class="w-8 h-8 rounded-lg bg-white/10 text-emerald-300 flex items-center justify-center shrink-0">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                </span>
+                                <div>
+                                    <p class="font-heading font-bold text-white">Factory &amp; Head Office</p>
+                                    <p class="text-slate-300 text-xs">Razabad, Faisalabad, Punjab, Pakistan</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3">
+                                <span class="w-8 h-8 rounded-lg bg-white/10 text-emerald-300 flex items-center justify-center shrink-0">
+                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+                                </span>
+                                <div>
+                                    <p class="font-heading font-bold text-white">Official Facebook Page</p>
+                                    <a href="https://www.facebook.com/maliksabirfoods" target="_blank" rel="noopener noreferrer" class="text-emerald-300 text-xs underline hover:text-white">
+                                        facebook.com/maliksabirfoods
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="relative z-10 pt-8 mt-8 border-t border-white/15 text-xs text-slate-300">
+                        Fast dispatch • High retail turnover • Attractive trade margins
+                    </div>
+                </div>
+
+                <!-- Right WhatsApp Form (7 cols) -->
+                <div class="lg:col-span-7 p-8 sm:p-10">
+                    <h3 class="font-heading font-extrabold text-xl text-royal-navy mb-1">Send Trade Inquiry via WhatsApp</h3>
+                    <p class="text-xs sm:text-sm text-slate-500 mb-6">Complete the fields below to launch a pre-filled WhatsApp message to our trade desk.</p>
+
+                    <form id="whatsapp-form" class="space-y-4">
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="inq-name" class="block text-xs font-bold uppercase text-slate-700 mb-1.5">Full Name *</label>
+                                <input type="text" id="inq-name" required placeholder="e.g., Muhammad Usman"
+                                       class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-forest focus:ring-2 focus:ring-forest/15 transition" />
+                            </div>
+                            <div>
+                                <label for="inq-city" class="block text-xs font-bold uppercase text-slate-700 mb-1.5">City / District *</label>
+                                <input type="text" id="inq-city" required placeholder="e.g., Faisalabad, Lahore, Multan"
+                                       class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-forest focus:ring-2 focus:ring-forest/15 transition" />
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="inq-type" class="block text-xs font-bold uppercase text-slate-700 mb-1.5">Business Type *</label>
+                                <select id="inq-type" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:border-forest focus:ring-2 focus:ring-forest/15 transition">
+                                    <option value="Regional Distributor">Regional Distributor</option>
+                                    <option value="Wholesale Dealer">Wholesale Dealer</option>
+                                    <option value="Superstore / Retail Shop">Superstore / Retail Shop</option>
+                                    <option value="General / Export Inquiry">General / Export Inquiry</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="inq-phone" class="block text-xs font-bold uppercase text-slate-700 mb-1.5">Phone / WhatsApp *</label>
+                                <input type="tel" id="inq-phone" required placeholder="03XX-XXXXXXX"
+                                       class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-forest focus:ring-2 focus:ring-forest/15 transition" />
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="inq-message" class="block text-xs font-bold uppercase text-slate-700 mb-1.5">Products of Interest / Message</label>
+                            <textarea id="inq-message" rows="3" placeholder="Mention the snack lines you wish to stock (Sigma Snacks, Time Pass, Kabab Ji Pops, Sheru Bhai, Slanty...)"
+                                      class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:border-forest focus:ring-2 focus:ring-forest/15 transition"></textarea>
+                        </div>
+
+                        <button type="submit"
+                                class="w-full py-4 px-6 rounded-xl bg-[#25D366] hover:bg-[#1ebe5d] text-white font-heading font-bold text-sm sm:text-base shadow-lg shadow-emerald-600/20 flex items-center justify-center gap-2.5 transition-all transform hover:-translate-y-0.5">
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.03 2c-5.52 0-10 4.48-10 10 0 1.77.46 3.45 1.27 4.91L2 22l5.25-1.38c1.41.77 3.03 1.21 4.78 1.21 5.52 0 10-4.48 10-10s-4.48-10-10-10zm5.83 14.12c-.24.68-1.41 1.3-1.96 1.38-.51.08-1.15.11-1.86-.11-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.92-4.29-5.07-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .39 0 .56.01.18.01.42-.07.66.5.24.59.83 2.02.9 2.17.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.39-.25.66-.15.27.1 1.72.81 2.01.96.3.15.49.22.56.34.08.13.08.73-.16 1.41z"/></svg>
+                            Send Inquiry Directly via WhatsApp
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 8. FOOTER                                                             -->
+    <!-- ===================================================================== -->
+    <footer class="bg-royal-navy text-slate-300 py-12 border-t border-white/10 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-white/10">
+                <div class="text-center md:text-left">
+                    <span class="font-heading font-black text-xl text-white tracking-tight">
+                        MALIK SABIR <span class="text-emerald-400">FOODS</span>
+                    </span>
+                    <p class="text-xs text-slate-400 mt-1">Razabad, Faisalabad, Punjab, Pakistan • Established 2017</p>
+                </div>
+                <div class="flex flex-wrap items-center justify-center gap-6 font-medium">
+                    <a href="#home" class="hover:text-white transition">Home</a>
+                    <a href="#products" class="hover:text-white transition">Our Snacks</a>
+                    <a href="#quality" class="hover:text-white transition">Quality &amp; Safety</a>
+                    <a href="#about" class="hover:text-white transition">Leadership</a>
+                    <a href="https://www.facebook.com/maliksabirfoods" target="_blank" rel="noopener noreferrer" class="text-emerald-300 hover:text-white transition">Facebook (/maliksabirfoods)</a>
+                </div>
+            </div>
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-2">
+                <p>© <span id="year"></span> Malik Sabir Foods. All Rights Reserved.</p>
+                <p>PFA Licensed • HACCP &amp; GMP Compliant Facility</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- PRODUCT QUICK-VIEW MODAL                                              -->
+    <!-- ===================================================================== -->
+    <div id="product-modal" class="fixed inset-0 z-50 hidden bg-slate-950/75 backdrop-blur-sm items-center justify-center p-4" role="dialog" aria-modal="true">
+        <div class="bg-white rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl relative">
+            <button id="close-modal" aria-label="Close modal" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-black/25 hover:bg-black/45 text-white flex items-center justify-center font-bold z-10 transition">
+                ✕
+            </button>
+            <div id="modal-content"></div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- EASY EDIT CONFIGURATION: WHATSAPP NUMBER, LOGO, RATES & PRODUCTS      -->
+    <!-- ===================================================================== -->
+    <script>
+        const SITE_CONFIG = {
+            companyName: "Malik Sabir Foods",
+            // Replace with Malik Sabir Foods' official WhatsApp number (international format, no + or spaces)
+            whatsappNumber: "923001234567",
+            // Save your official PNG logo as 'images/logo.png' to replace the vector emblem automatically
+            logoImage: "images/logo.png"
+        };
+
+        // EDIT PACK RATES, IMAGE PATHS, OR ADD NEW PRODUCTS RIGHT HERE:
+        const PRODUCTS = [
+            {
+                id: 1,
+                name: "Time Pass — Classic",
+                category: "extruded",
+                badge: "Bestseller",
+                tagline: "PURE GOLDEN CRUNCH FOR EVERY MOMENT!",
+                rates: ["Rs. 10", "Rs. 20", "Rs. 50", "Family Pack"],
+                image: "images/timepass-classic.png",
+                packGradient: "from-amber-400 via-yellow-500 to-amber-700",
+                packTitle: "TIME PASS",
+                packSub: "CLASSIC",
+                urduLine: "",
+                description: "Light, crispy golden corn sticks lightly dusted with fine sea salt and savory notes for anytime munching.",
+                ingredients: "Refined Corn Grits, Rice Meal, Edible Vegetable Palm Olein, Iodized Salt, Mild Savory Seasoning."
+            },
+            {
+                id: 2,
+                name: "Time Pass — Masala",
+                category: "extruded",
+                badge: "Spicy Hit",
+                tagline: "SPICE THAT MAKES EVERY MOMENT MASALEDAR!",
+                rates: ["Rs. 10", "Rs. 20", "Rs. 50", "Family Pack"],
+                image: "images/timepass-masala.png",
+                packGradient: "from-orange-500 via-crimson to-red-900",
+                packTitle: "TIME PASS",
+                packSub: "MASALA",
+                urduLine: "",
+                description: "Bold Pakistani chaat spices, tangy dry mango, and red chili kick coated evenly on crunchy extruded curls.",
+                ingredients: "Corn Grits, Edible Vegetable Oil, Red Chili, Cumin, Coriander, Dry Mango Powder, Black Salt, Citric Acid."
+            },
+            {
+                id: 3,
+                name: "Time Pass — Yogurt & Herb",
+                category: "extruded",
+                badge: "Fan Favorite",
+                tagline: "FRESH HERBS. CREAMY YOGURT. ULTIMATE CRUNCH!",
+                rates: ["Rs. 10", "Rs. 20", "Rs. 50", "Family Pack"],
+                image: "images/timepass-yogurt.png",
+                packGradient: "from-emerald-500 via-forest-mid to-forest-dark",
+                packTitle: "TIME PASS",
+                packSub: "YOGURT & HERB",
+                urduLine: "",
+                description: "Refreshing garden herbs and mint blended with smooth, creamy tangy yogurt seasoning over crispy puffs.",
+                ingredients: "Corn Grits, Edible Vegetable Oil, Yogurt Powder (Milk Solids), Dried Parsley, Mint Leaves, Garlic & Onion Powder."
+            },
+            {
+                id: 4,
+                name: "Kabab Ji Pops",
+                category: "extruded",
+                badge: "Signature",
+                tagline: "کباب جی پاپس — مزہ جو دل جیت لے",
+                rates: ["Rs. 10", "Rs. 20", "Rs. 50", "Family Pack"],
+                image: "images/kabab-ji-pops.png",
+                packGradient: "from-forest-mid via-forest to-forest-dark",
+                packTitle: "KABAB JI POPS",
+                packSub: "SAVORY CORN POPS",
+                urduLine: "مزہ جو دل جیت لے",
+                description: "Savory golden corn pops bursting with authentic smoky seekh kabab spices and crisp melt-in-mouth texture.",
+                ingredients: "Whole Corn Grits, Edible Vegetable Oil, Seekh Kabab Spice Blend, Roasted Cumin, Ginger, Garlic, Iodized Salt."
+            },
+            {
+                id: 5,
+                name: "Sheru Bhai Snacks",
+                category: "kids",
+                badge: "Kids' Choice",
+                tagline: "The King of Crunch — کھاؤ تو شان سے!",
+                rates: ["Rs. 10", "Rs. 20", "Rs. 50"],
+                image: "images/sheru-bhai.png",
+                packGradient: "from-royal via-blue-800 to-royal-navy",
+                packTitle: "SHERU BHAI",
+                packSub: "KING OF CRUNCH",
+                urduLine: "کھاؤ تو شان سے!",
+                description: "Fun, crunchy corn puffs crafted especially for kids with mild, yummy cheese-tomato seasoning and vibrant packs.",
+                ingredients: "Corn Meal, Rice Flour, Edible Vegetable Oil, Mild Cheese & Tomato Seasoning, Iodized Salt."
+            },
+            {
+                id: 6,
+                name: "Sigma Crunchy Snacks",
+                category: "extruded",
+                badge: "Flagship",
+                tagline: "MAXIMUM CRUNCH IN EVERY BITE!",
+                rates: ["Rs. 10", "Rs. 20", "Rs. 50", "Family Pack"],
+                image: "images/sigma-snacks.png",
+                packGradient: "from-crimson via-red-700 to-royal-navy",
+                packTitle: "SIGMA",
+                packSub: "CRUNCHY SNACKS",
+                urduLine: "",
+                description: "High-crunch extruded snacks coated in bold savory seasoning and sealed in nitrogen-flushed metallized packs.",
+                ingredients: "Refined Corn Grits, Edible Vegetable Palm Olein, Maltodextrin, Cheese & Savory Spices, Iodized Salt."
+            },
+            {
+                id: 7,
+                name: "Finger Fresh",
+                category: "kids",
+                badge: "Fun Rings",
+                tagline: "CRUNCHY RINGS FOR PLAYFUL SNACKING!",
+                rates: ["Rs. 10", "Rs. 20", "Rs. 50"],
+                image: "images/finger-fresh.png",
+                packGradient: "from-rose-500 via-crimson to-red-900",
+                packTitle: "FINGER FRESH",
+                packSub: "CRUNCHY RINGS",
+                urduLine: "",
+                description: "Crispy wearable rings and finger snacks glazed with a sweet-and-tangy masala seasoning loved by school kids.",
+                ingredients: "Refined Wheat & Corn Flour, Edible Vegetable Oil, Tangy Tomato & Masala Seasoning, Iodized Salt."
+            },
+            {
+                id: 8,
+                name: "Aloo Chips",
+                category: "fried",
+                badge: "Farm Fresh",
+                tagline: "THIN-SLICED GOLDEN POTATO WAFERS!",
+                rates: ["Rs. 10", "Rs. 20", "Rs. 50", "Family Pack"],
+                image: "images/aloo-chips.png",
+                packGradient: "from-yellow-500 via-amber-600 to-orange-800",
+                packTitle: "ALOO CHIPS",
+                packSub: "CRISPY WAFERS",
+                urduLine: "",
+                description: "Selected Pakistani farm potatoes sliced thin and fried in fresh palm olein for an authentic, shattering crunch.",
+                ingredients: "Fresh Farm Potatoes, Edible Vegetable Palm Olein, Classic Masala / Sea Salt."
+            },
+            {
+                id: 9,
+                name: "Dam Daar Biryani",
+                category: "fried",
+                badge: "Desi Bold",
+                tagline: "AUTHENTIC PAKISTANI BIRYANI SPICE CRUNCH!",
+                rates: ["Rs. 10", "Rs. 20", "Rs. 50"],
+                image: "images/dam-daar-biryani.png",
+                packGradient: "from-red-700 via-orange-700 to-amber-900",
+                packTitle: "DAM DAAR",
+                packSub: "BIRYANI SNACK",
+                urduLine: "",
+                description: "Infused with traditional Pakistani biryani spices—star anise, cardamom, fried onion, and tangy plum notes.",
+                ingredients: "Corn & Potato Base, Edible Vegetable Oil, Biryani Spice Mix (Cardamom, Clove, Cumin, Fried Onion Powder)."
+            },
+            {
+                id: 10,
+                name: "Malik Gold Salted Slanty",
+                category: "fried",
+                badge: "Classic Gold",
+                tagline: "GOLDEN, LIGHT & CRISPY SALTED SLANTY!",
+                rates: ["Rs. 10", "Rs. 20", "Rs. 50", "Family Pack"],
+                image: "images/malik-gold-slanty.png",
+                packGradient: "from-amber-500 via-yellow-600 to-yellow-800",
+                packTitle: "MALIK GOLD",
+                packSub: "SALTED SLANTY",
+                urduLine: "",
+                description: "Delicate, airy slanted potato-corn crisps fried to golden perfection and lightly seasoned with fine salt.",
+                ingredients: "Potato Starch, Corn Flour, Edible Vegetable Oil, Fine Iodized Salt."
+            },
+            {
+                id: 11,
+                name: "Limon Karari",
+                category: "fried",
+                badge: "Zesty Nimko",
+                tagline: "TANGY NIMBU KICK WITH KARARI CRUNCH!",
+                rates: ["Rs. 10", "Rs. 20", "Rs. 50", "Family Pack"],
+                image: "images/limon-karari.png",
+                packGradient: "from-lime-500 via-forest-mid to-forest-dark",
+                packTitle: "LIMON KARARI",
+                packSub: "CHATPATTA NIMKO",
+                urduLine: "",
+                description: "Crunchy traditional sev and pulse nimko blasted with zesty lime juice seasoning and cracked black pepper.",
+                ingredients: "Chickpea Flour (Besan), Lentils, Peanuts, Edible Vegetable Oil, Dried Lime Powder, Black Pepper, Chaat Masala."
+            }
+        ];
+
+        // =====================================================================
+        // RENDER & INTERACTIVITY LOGIC
+        // =====================================================================
+
+        // 1. Render Circular Company Logo (matching your circular MS farm/crimson ribbon logo) with auto-fallback to images/logo.png
+        const logoContainer = document.getElementById("header-logo-container");
+        const circularLogoSVG = `
+            <svg viewBox="0 0 120 120" class="w-full h-full drop-shadow" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#BAE6FD"/>
+                        <stop offset="100%" stop-color="#E0F2FE"/>
+                    </linearGradient>
+                </defs>
+                <!-- Outer Circular Frame -->
+                <circle cx="60" cy="60" r="54" fill="url(#skyGrad)" stroke="#1E293B" stroke-width="2.5"/>
+                <!-- Sun -->
+                <circle cx="86" cy="44" r="13" fill="#FACC15"/>
+                <!-- Green Rolling Fields -->
+                <path d="M10 74 Q42 54 110 66 L106 84 L14 84 Z" fill="#22C55E"/>
+                <path d="M16 78 Q45 64 70 76" stroke="#FFFFFF" stroke-width="2.5" fill="none"/>
+                <path d="M30 80 Q55 68 82 78" stroke="#FFFFFF" stroke-width="2.5" fill="none"/>
+                <!-- Farmhouse -->
+                <polygon points="72,54 86,44 100,54" fill="#B45309"/>
+                <rect x="75" y="54" width="22" height="14" fill="#FEF3C7"/>
+                <!-- Tree Left -->
+                <rect x="33" y="58" width="4" height="14" fill="#14532D"/>
+                <circle cx="35" cy="50" r="14" fill="#15803D"/>
+                <!-- 'ms' Monogram with Leaves -->
+                <text x="58" y="36" text-anchor="middle" fill="#1E293B" font-family="Poppins, sans-serif" font-weight="800" font-size="24">ms</text>
+                <path d="M58 17 Q50 10 46 15 Q52 20 58 17 Z" fill="#15803D"/>
+                <path d="M58 17 Q66 10 70 15 Q64 20 58 17 Z" fill="#15803D"/>
+                <!-- Bottom Black Arc for FOODS -->
+                <path d="M22 86 A44 44 0 0 0 98 86 L90 98 A36 36 0 0 1 30 98 Z" fill="#1E293B"/>
+                <text x="60" y="106" text-anchor="middle" fill="#FFFFFF" font-family="Poppins, sans-serif" font-weight="700" font-size="11" letter-spacing="1.5">FOODS</text>
+                <!-- Crimson Red Ribbon Banner -->
+                <path d="M4 68 Q60 76 116 68 L112 88 Q60 96 8 88 Z" fill="#B91C1C" stroke="#7F1D1D" stroke-width="1.5"/>
+                <text x="60" y="84" text-anchor="middle" fill="#FACC15" font-family="Poppins, sans-serif" font-weight="900" font-size="13.5" letter-spacing="0.5">MALIK SABIR</text>
+            </svg>`;
+
+        const logoImg = new Image();
+        logoImg.src = SITE_CONFIG.logoImage;
+        logoImg.alt = SITE_CONFIG.companyName;
+        logoImg.className = "w-full h-full object-contain rounded-full";
+        logoImg.onload = () => {
+            logoContainer.innerHTML = "";
+            logoContainer.appendChild(logoImg);
+        };
+        logoImg.onerror = () => {
+            logoContainer.innerHTML = circularLogoSVG;
+        };
+
+        // 2. Render Product Cards (Uses real image if present in images/, otherwise custom 3D pillow-pack artwork)
+        const productGrid = document.getElementById("product-grid");
+
+        function renderProducts(filter = "all") {
+            const filtered = filter === "all" ? PRODUCTS : PRODUCTS.filter(p => p.category === filter);
+            productGrid.innerHTML = filtered.map(product => `
+                <div onclick="openProductModal(${product.id})"
+                     class="cursor-pointer bg-white rounded-3xl border border-slate-200 hover:border-forest shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col justify-between group">
+                    <div>
+                        <!-- Visual Pack Container -->
+                        <div class="relative h-60 bg-gradient-to-b from-slate-100 to-white flex items-center justify-center p-5 overflow-hidden">
+                            <span class="absolute top-3.5 left-3.5 z-10 px-2.5 py-1 rounded-full text-[10px] font-heading font-bold uppercase tracking-wider bg-royal-navy text-white shadow-sm">
+                                ${product.badge}
+                            </span>
+
+                            <!-- Local Real Image (Displays automatically if file exists in images/) -->
+                            <img src="${product.image}" alt="${product.name}"
+                                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                                 class="h-48 w-auto object-contain drop-shadow-xl group-hover:scale-105 transition-transform duration-300" />
+
+                            <!-- Fallback 3D Pillow-Pack Vector Graphic -->
+                            <div style="display:none;"
+                                 class="pillow-pack w-36 h-48 rounded-xl bg-gradient-to-br ${product.packGradient} p-3 flex-col items-center justify-between text-center text-white group-hover:scale-105 transition-transform duration-300">
+                                <span class="text-[8px] uppercase tracking-widest text-white/90 font-bold bg-black/25 px-2 py-0.5 rounded">Malik Sabir Foods</span>
+                                <div class="my-auto">
+                                    <span class="block font-heading font-black text-base leading-tight drop-shadow">${product.packTitle}</span>
+                                    <span class="block font-heading font-bold text-[9px] text-amber-200 tracking-wider uppercase mt-0.5">${product.packSub}</span>
+                                    ${product.urduLine ? `<span class="block font-urdu text-xs text-white mt-1" dir="rtl">${product.urduLine}</span>` : ''}
+                                </div>
+                                <span class="text-[10px] font-heading font-extrabold bg-white text-royal-navy px-2.5 py-0.5 rounded-full shadow-sm">${product.rates[0]}</span>
+                            </div>
+                        </div>
+
+                        <!-- Card Text Details -->
+                        <div class="px-5 pt-2 pb-4">
+                            <h3 class="font-heading font-extrabold text-lg text-royal-navy group-hover:text-forest transition-colors">
+                                ${product.name}
+                            </h3>
+                            <p class="text-xs text-slate-600 mt-1.5 line-clamp-2 leading-relaxed">${product.description}</p>
+                        </div>
+                    </div>
+
+                    <!-- Retail Pack Rates Footer -->
+                    <div class="px-5 pb-5 pt-3 border-t border-slate-100 flex flex-wrap gap-1.5">
+                        ${product.rates.map(r => `<span class="text-[11px] font-heading font-bold px-2.5 py-1 rounded-lg bg-forest-light text-forest border border-forest/15">${r}</span>`).join("")}
+                    </div>
+                </div>
+            `).join("");
+        }
+
+        renderProducts("all");
+
+        // 3. Category Filter Buttons
+        document.querySelectorAll(".filter-btn").forEach(btn => {
+            btn.addEventListener("click", () => {
+                document.querySelectorAll(".filter-btn").forEach(b => {
+                    b.classList.remove("active", "bg-forest", "text-white", "shadow-md");
+                    b.classList.add("bg-white", "text-slate-700", "border", "border-slate-200");
+                });
+                btn.classList.add("active", "bg-forest", "text-white", "shadow-md");
+                btn.classList.remove("bg-white", "text-slate-700", "border", "border-slate-200");
+                renderProducts(btn.dataset.filter);
+            });
+        });
+
+        // 4. Quick-View Product Modal
+        const modal = document.getElementById("product-modal");
+        const modalContent = document.getElementById("modal-content");
+
+        window.openProductModal = function(id) {
+            const p = PRODUCTS.find(item => item.id === id);
+            if (!p) return;
+
+            modalContent.innerHTML = `
+                <div class="bg-gradient-to-r ${p.packGradient} p-6 sm:p-7 text-white text-center relative">
+                    <span class="inline-block px-3 py-1 rounded-full bg-black/25 text-white font-heading font-bold text-xs uppercase tracking-wider mb-2">${p.badge}</span>
+                    <h3 class="font-heading font-black text-2xl">${p.name}</h3>
+                    <p class="text-xs sm:text-sm font-semibold text-amber-200 mt-1">${p.tagline}</p>
+                </div>
+                <div class="p-6 sm:p-7 space-y-5">
+                    <div>
+                        <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Description</p>
+                        <p class="text-sm text-slate-700 leading-relaxed">${p.description}</p>
+                    </div>
+                    <div>
+                        <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2">Available Retail Pack Rates</p>
+                        <div class="flex flex-wrap gap-2">
+                            ${p.rates.map(r => `<span class="px-3.5 py-1.5 rounded-xl bg-forest-light border border-forest/20 text-forest font-heading font-bold text-xs">${r}</span>`).join("")}
+                        </div>
+                    </div>
+                    <div>
+                        <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Ingredients &amp; Quality Note</p>
+                        <p class="text-xs text-slate-600 bg-slate-50 p-3.5 rounded-xl border border-slate-200 leading-relaxed">${p.ingredients}</p>
+                    </div>
+                    <div class="pt-1">
+                        <a href="#distributor" onclick="closeProductModal()"
+                           class="block w-full text-center py-3.5 rounded-xl bg-forest hover:bg-forest-mid text-white font-heading font-bold text-sm shadow-md transition">
+                            Inquire Wholesale Rates for ${p.name} &rarr;
+                        </a>
+                    </div>
+                </div>
+            `;
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+            document.body.style.overflow = "hidden";
+        };
+
+        window.closeProductModal = function() {
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+            document.body.style.overflow = "";
+        };
+
+        document.getElementById("close-modal").addEventListener("click", closeProductModal);
+        modal.addEventListener("click", (e) => { if (e.target === modal) closeProductModal(); });
+        document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeProductModal(); });
+
+        // 5. Direct WhatsApp Form Submission
+        document.getElementById("whatsapp-form").addEventListener("submit", function(e) {
+            e.preventDefault();
+            const name = document.getElementById("inq-name").value.trim();
+            const city = document.getElementById("inq-city").value.trim();
+            const type = document.getElementById("inq-type").value;
+            const phone = document.getElementById("inq-phone").value.trim();
+            const msg = document.getElementById("inq-message").value.trim();
+
+            const formattedText =
+                `*New Trade / Distributor Inquiry — ${SITE_CONFIG.companyName}*%0A%0A` +
+                `*Name:* ${encodeURIComponent(name)}%0A` +
+                `*City:* ${encodeURIComponent(city)}%0A` +
+                `*Business Type:* ${encodeURIComponent(type)}%0A` +
+                `*Contact No:* ${encodeURIComponent(phone)}%0A` +
+                `*Message:* ${encodeURIComponent(msg || "Interested in wholesale price list and dealership terms.")}`;
+
+            const whatsappURL = `https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${formattedText}`;
+            window.open(whatsappURL, "_blank", "noopener,noreferrer");
+        });
+
+        // 6. Mobile Menu Toggle & Footer Year
+        const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+        const iconOpen = document.getElementById("menu-icon-open");
+        const iconClose = document.getElementById("menu-icon-close");
+
+        mobileMenuBtn.addEventListener("click", () => {
+            const isHidden = mobileMenu.classList.contains("hidden");
+            mobileMenu.classList.toggle("hidden");
+            iconOpen.classList.toggle("hidden", !isHidden);
+            iconClose.classList.toggle("hidden", isHidden);
+        });
+
+        document.querySelectorAll(".mobile-nav-link").forEach(link => {
+            link.addEventListener("click", () => {
+                mobileMenu.classList.add("hidden");
+                iconOpen.classList.remove("hidden");
+                iconClose.classList.add("hidden");
+            });
+        });
+
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
